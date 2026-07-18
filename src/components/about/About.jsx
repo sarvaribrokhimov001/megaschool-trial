@@ -10,7 +10,7 @@ export default function About() {
     <section id="about" className="bg-black border-3 border-lime-600">
       <div className="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644" alt="about" className="rounded-3xl shadow-xl" />
+          <img src="https://avatars.mds.yandex.net/get-altay/1464052/2a00000185de813273a0b82100bb2b8fd8f8/orig" alt="about" className="rounded-3xl shadow-xl" />
         </div>
 
         <div>
