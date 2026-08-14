@@ -28,8 +28,8 @@ export default function Order() {
         backgroundColor: "black",
         color: "lime",
         fontWeight: "bold",
-        fontSize: "18px",
-        width: "700px"
+        fontSize: "17px",
+        width: "800px"
       }
     });
 

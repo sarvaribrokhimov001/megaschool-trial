@@ -40,7 +40,7 @@ export default function FAQ() {
               </button>
 
               {open === index && (
-                <div className="px-6 pb-6 text-lime-600 text-2xl font-bold"> {item.answer} </div>
+                <div className="px-7 pb-7 text-lime-600 text-2xl font-bold"> {item.answer} </div>
               )}
             </div>
           ))}

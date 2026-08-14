@@ -1,9 +1,9 @@
 export default function Hero() {
   return (
-    <section className="pt-40 bg-black border-3 border-lime-600 min-h-[800px] flex items-center">
+    <section className="pt-52 bg-black border-3 border-lime-600 min-h-[800px] flex items-center">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-[45%_55%] gap-10 items-center px-6">
         <div className="text-white">
-          <span className="bg-inherit text-lime-600 border-3 border-lime-600 px-4 py-2 rounded-full font-bold"> #1 O‘quv markazi </span>
+          <span className="inline-block bg-inherit text-lime-600 border-3 border-lime-600 px-4 py-2 mt-5 rounded-full font-bold"> #1 O‘quv markazi </span>
           <h1 className="text-5xl md:text-7xl font-bold text-lime-600 mt-8 leading-tight"> Bugungi ta’lim <br /> Ertangi yetakchilik ! </h1>
           <p className="mt-6 text-lg font-bold text-lime-600"> MegaSchool — zamonaviy o‘quv markazi bo‘lib, unda o‘quvchilar tajribali ustozlar yordamida Ingliz tili, Dasturlash, Matematika va IT 
             ko‘nikmalarini rivojlantiradilar.

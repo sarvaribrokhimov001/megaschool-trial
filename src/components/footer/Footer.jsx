@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-lime-600">
+    <footer className="bg-black text-lime-600 border-3 border-lime-600">
       <div className="max-w-7xl mx-auto px-6 py-16 grid md:grid-cols-4 gap-10">
         <div>
           <h2 className="text-4xl font-bold"> MegaSchool </h2>

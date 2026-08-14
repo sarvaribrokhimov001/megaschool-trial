@@ -14,9 +14,9 @@ export default function Contact() {
           </div>
         </div>
 
-        {/* <div>
-          <iframe title="map" className="rounded-2xl w-full h-[400px]" src="https://maps.google.com/maps?q=Tashkent&t=&z=13&ie=UTF8&iwloc=&output=embed" />
-        </div> */}
+        <div>
+          <iframe title="map" className="rounded-2xl w-full h-[320px]" src="https://maps.google.com/maps?q=Tashkent&t=&z=13&ie=UTF8&iwloc=&output=embed" />
+        </div>
       </div>
     </section>
   );

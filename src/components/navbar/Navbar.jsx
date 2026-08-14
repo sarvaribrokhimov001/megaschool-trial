@@ -18,13 +18,13 @@ export default function Navbar() {
 
   return (
     <nav className="fixed top-0 left-0 w-full bg-black border-3 border-lime-600 shadow-md z-50">
-      <div className="max-w-[1400px] mx-auto flex justify-between items-center px-6 py-4">
+      <div className="max-w-[1450px] mx-auto flex justify-between items-center px-6 py-4">
         <div className="flex justify-center items-center gap-5">
           <Image src="/images/megaschool_logo.png" alt="Mega School" width={60} height={60} />
           <h1 className="text-3xl font-bold text-lime-600"> MegaSchool </h1>
         </div>
       
-        <ul className="hidden md:flex font-medium">
+        <ul className="hidden md:flex font-medium gap-3">
           {links.map((item) => (
             <li key={item.title}>
               <Link href={item.href} className="hover:text-red-600 w-25 font-bold duration-300 text-lime-600 text-2xl mr-4 transition"> {item.title} </Link>

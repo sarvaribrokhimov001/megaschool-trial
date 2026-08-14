@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "school tri",
-  description: "MegaSchool - English, Programming, IELTS and Mathematics courses in Uzbekistan.",
+  title: "megaschool trial",
+  description: "MegaSchool - English, Programming, IELTS and Mathematics courses in Uzbekistan."
 };
 
 export default function RootLayout({ children }) {

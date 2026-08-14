@@ -1,9 +1,4 @@
-export default function TeacherCard({
-  name,
-  subject,
-  image,
-  result
-}) {
+export default function TeacherCard({ name, subject, image, result }) {
   return (
     <div className="bg-black rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl duration-300">
       <img src={image} alt={name} className="w-full h-160 object-cover" />
